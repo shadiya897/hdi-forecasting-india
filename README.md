@@ -1,4 +1,4 @@
-# # HDI Forecasting & Subnational Inequality Analysis in India
+## HDI Forecasting & Subnational Inequality Analysis in India
 
 ## Overview
 Analyzed and forecasted Human Development Index (HDI) across 36 Indian states and union territories from 1990–2022 using time-series models.
